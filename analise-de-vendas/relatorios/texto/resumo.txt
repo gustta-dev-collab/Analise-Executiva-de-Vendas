@@ -1,0 +1,29 @@
+======================================================================
+RELATÓRIO EXECUTIVO DE VENDAS
+======================================================================
+
+INDICADORES GERAIS
+----------------------------------------------------------------------
+Total de vendas.............: 5000
+Quantidade vendida..........: 22436
+Faturamento total...........: R$ 80,544,832.44
+Lucro total.................: R$ 28,194,028.85
+Ticket médio................: R$ 16,108.97
+Desconto médio..............: 10.12%
+
+MELHORES RESULTADOS
+----------------------------------------------------------------------
+Estado com maior faturamento: CE (R$ 8,890,399.40)
+Melhor vendedor............: Mariana (R$ 11,067,514.06)
+Produto mais vendido.......: Notebook (2067 unidades)
+Forma de pagamento líder...: Boleto (1327 vendas)
+Canal de venda líder.......: Loja Física (1714 vendas)
+
+STATUS DAS VENDAS
+----------------------------------------------------------------------
+Concluída: 3974
+Cancelada: 1026
+
+======================================================================
+Relatório gerado automaticamente pelo Python.
+======================================================================
